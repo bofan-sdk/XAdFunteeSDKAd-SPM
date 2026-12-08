@@ -1,0 +1,9 @@
+.DS_Store
+.build/
+.swiftpm/
+
+# 本地测试与 Python 缓存
+/[Tt]est/
+/[Tt]ests/
+__pycache__/
+*.pyc

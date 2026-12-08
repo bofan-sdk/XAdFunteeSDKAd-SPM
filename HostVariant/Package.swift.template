@@ -1,0 +1,12 @@
+// swift-tools-version:5.3
+import PackageDescription
+
+let package = Package(
+    name: "XAdFunteeSDKAd", platforms: [.iOS("11.0")],
+    products: [.library(name: "XAdFunteeSDKAdAdapterOnly", targets: ["FunteeHostSupport"])],
+    dependencies: [.package(url: "https://github.com/bofan-sdk/AdWangMaiSDK-SPM.git", .exact("8.2.4"))],
+    targets: [
+        .binaryTarget(name: "XAdFunteeSDKAd", path: "Binaries/XAdFunteeSDKAd.xcframework"),
+        .target(name: "FunteeHostSupport", dependencies: ["XAdFunteeSDKAd", .product(name: "AdWangMaiSDK", package: "AdWangMaiSDK-SPM")], publicHeadersPath: "include", linkerSettings: [.linkedFramework("Foundation"), .linkedFramework("UIKit")])
+    ]
+)

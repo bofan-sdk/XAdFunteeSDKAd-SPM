@@ -1,0 +1,193 @@
+{
+  "format": 2,
+  "package": "XAdFunteeSDKAd",
+  "packageVersion": "8.2.4",
+  "sdkVersionRaw": "8.2.4",
+  "mode": "managed",
+  "product": "XAdFunteeSDKAd",
+  "supportTarget": "FunteeFullSupport",
+  "coreDependency": {
+    "url": "https://github.com/bofan-sdk/AdWangMaiSDK-SPM.git",
+    "version": "8.2.4",
+    "product": "AdWangMaiSDK"
+  },
+  "binaries": [
+    {
+      "name": "XAdFunteeSDKAd",
+      "path": "Binaries/XAdFunteeSDKAd.xcframework"
+    },
+    {
+      "name": "OneAdSDK",
+      "path": "Binaries/OneAdSDK.xcframework"
+    }
+  ],
+  "vendorBinaries": [
+    "OneAdSDK"
+  ],
+  "resources": [
+    {
+      "name": "XrsImage.bundle",
+      "owner": "vendor",
+      "supportTarget": "FunteeFullSupport",
+      "wrapperBundle": "XAdFunteeSDKAd_FunteeFullSupport.bundle",
+      "sourcePath": "Sources/FunteeFullSupport/Resources/XrsImage.bundle",
+      "entries": [
+        {
+          "path": ".",
+          "type": "directory"
+        },
+        {
+          "path": "ad_soundoff@2x.png",
+          "type": "file",
+          "sha256": "30efafcf3d4a25927ec96b0174498991bd62898e4bbb546ecd16377f0a9ed339",
+          "size": 330
+        },
+        {
+          "path": "ad_soundoff@3x.png",
+          "type": "file",
+          "sha256": "ef89890bf02f3a2363268d7f888efa0dce6472a0cb48dc0cebec3e0e43327e4b",
+          "size": 431
+        },
+        {
+          "path": "ad_soundon@2x.png",
+          "type": "file",
+          "sha256": "d919e1d62cef63f548902a6c20536417e9847573daf74e461b47df5adc1f0c77",
+          "size": 267
+        },
+        {
+          "path": "ad_soundon@3x.png",
+          "type": "file",
+          "sha256": "8e56b47b9c05649a12862a5999f2d9ffcdbb733e6894b5bc60753be46165c819",
+          "size": 351
+        },
+        {
+          "path": "back@3x.png",
+          "type": "file",
+          "sha256": "124e7907f1774061b5a75bcf7a984b438c05a9f81091f7430b8115cb75f040e6",
+          "size": 1058
+        },
+        {
+          "path": "fanti_ad_default_close.png",
+          "type": "file",
+          "sha256": "63e6d0a8bad689661f4721a4076ea75e7000f983f95e8d950dd664de6964c7e4",
+          "size": 574
+        },
+        {
+          "path": "fanti_ic_mute.png",
+          "type": "file",
+          "sha256": "1b4dd5d3c7145fc248b38717317940a233671c778817e0f996a7ad1c9a8b32d7",
+          "size": 4296
+        },
+        {
+          "path": "fanti_ic_voice.png",
+          "type": "file",
+          "sha256": "d9f943eb9ba95c487e8890cedddf0df61865dfb3b966133153771233c9090e82",
+          "size": 4795
+        },
+        {
+          "path": "fanti_web_close_normal@3x.png",
+          "type": "file",
+          "sha256": "f79039589ab8ce7be5e236610f8fbc853ae941035cd678b72b36561401710429",
+          "size": 313
+        },
+        {
+          "path": "feed_close@2x.png",
+          "type": "file",
+          "sha256": "1f950dddd6d14ed9f61c865d485ce67b65b65648220eaa236260f37a81ef53d5",
+          "size": 944
+        },
+        {
+          "path": "feed_close@3x.png",
+          "type": "file",
+          "sha256": "9483c8eff3a00e8b1737f186bb875a88ef8fd5be4953a4c7e96e164fd74b466d",
+          "size": 1364
+        },
+        {
+          "path": "feed_web_loading.gif",
+          "type": "file",
+          "sha256": "12e17e694b4150603accaba57efab834a05e339fab7865cc5394111e7906a830",
+          "size": 5908
+        },
+        {
+          "path": "ft_ad_close_white.png",
+          "type": "file",
+          "sha256": "9940635e98fc04558d3271b8732586c5a8d9324bdc1a7b7d34fc939257806b77",
+          "size": 828
+        },
+        {
+          "path": "ftad_logo.png",
+          "type": "file",
+          "sha256": "deb577d763aad2c92d8bf0101d4c08d06601b13a7c1dfbd50e0a6a0235616c1a",
+          "size": 3515
+        },
+        {
+          "path": "loding@2x.png",
+          "type": "file",
+          "sha256": "71b0dc893cc9afbc52f4fbddf4256748f3a0f4bd07dcf0f245ec0ac1c2f54df7",
+          "size": 1006
+        },
+        {
+          "path": "onead_splash_shake.png",
+          "type": "file",
+          "sha256": "41349781e14c86b05fb66a51a3c5203e1ccbd2921800f37576bfb03ad031c0f7",
+          "size": 1005
+        },
+        {
+          "path": "onead_splash_shake_circle.png",
+          "type": "file",
+          "sha256": "43ed572cb5132113d571bb9634bacaad82c6d4a1f873a09f8eac23ab45e09d9a",
+          "size": 24726
+        },
+        {
+          "path": "pause@2x.png",
+          "type": "file",
+          "sha256": "8be444e02a9c87bf735a5a381d880ca7b95f4404b59881c35af30f14a7d7ef94",
+          "size": 2856
+        },
+        {
+          "path": "poor_content_night@3x.png",
+          "type": "file",
+          "sha256": "25bc3e547975ab9272b1a06b4fcfd9a760420d9d5daebf08b5eebeece67fc2d1",
+          "size": 1558
+        },
+        {
+          "path": "poor_content_write@3x.png",
+          "type": "file",
+          "sha256": "c729c4487fa76d705044b8b9f3336a00e1e38b3cbe08d8ead8b1b4f3054eefa9",
+          "size": 1095
+        },
+        {
+          "path": "shake_mobile@3x.png",
+          "type": "file",
+          "sha256": "5712deca413eace7f57df75a4fa908f0c3af432d7526079711dcbc7489852473",
+          "size": 11429
+        },
+        {
+          "path": "splash_jump@2x.png",
+          "type": "file",
+          "sha256": "1d67c3044dc9f314712e792e9636e22c07279f0a298c051c5854a55e8fcc2a27",
+          "size": 1544
+        },
+        {
+          "path": "splash_jump@3x.png",
+          "type": "file",
+          "sha256": "62aee265d152deb7a7f3a22bca9f661bd1c903c75fc7dc3b03abd6b6cbba6637",
+          "size": 2273
+        },
+        {
+          "path": "uninterested_night@3x.png",
+          "type": "file",
+          "sha256": "91cd1a6c2c63e760329d30527310d39f516afc2d4d659fd4386e538974cd71d7",
+          "size": 1860
+        },
+        {
+          "path": "uninterested_write@3x.png",
+          "type": "file",
+          "sha256": "171e62304a8e6585f105c215d2e2cb2e0b0d8763863a538bc80955703c3d4305",
+          "size": 1264
+        }
+      ]
+    }
+  ],
+  "requiresObjC": true
+}

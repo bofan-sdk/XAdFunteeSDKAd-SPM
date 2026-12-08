@@ -1,0 +1,11 @@
+{
+  "format": 2,
+  "mode": "host",
+  "package": "XAdFunteeSDKAd",
+  "packageVersion": "8.2.4-host.1",
+  "product": "XAdFunteeSDKAdAdapterOnly",
+  "resources": [],
+  "sdkVersionRaw": "8.2.4",
+  "supportTarget": "FunteeHostSupport",
+  "vendorBinaries": []
+}
